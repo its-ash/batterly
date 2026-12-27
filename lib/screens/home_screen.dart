@@ -80,7 +80,7 @@ class _HomeScreenState extends State<HomeScreen> {
         final config = _settings.config;
         return UiScaffold(
           appBar: UiAppBar(
-            title: 'Batterly',
+            title: 'Current',
             actions: [UiIconButton(Icons.settings_rounded, tooltip: 'Settings', onPressed: _openSettings)],
           ),
           scrollable: true,

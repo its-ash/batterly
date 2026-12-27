@@ -1,4 +1,4 @@
-# Batterly (package: batterly / com.itsash.batterly)
+# Current (package: batterly / com.itsash.batterly)
 
 Battery monitor: live charging current and watts, drain history, charge alarm, battery health
 (estimated capacity, cycles), Bluetooth device batteries. Native Kotlin reads the battery and runs the
@@ -95,9 +95,9 @@ Keep the Kotlin `Snapshot.kt` / `CurrentMath.kt` names and the Dart enums in syn
 
 ## Release (Ash Store)
 
-- `store.json` (id `batterly`, repo its-ash/batterly), `store.mk`, `index.html` + `CNAME`
-  (`batterly.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `store.json` (id `batterly`, repo its-ash/current), `store.mk`, `index.html` + `CNAME`
+  (`current.itsash.in`). See `../ash-store/store-kit/STORE.md`.
 - `make deploy` = bump version → build → commit, tag `vX.Y.Z`, push → GitHub release with
-  `batterly.apk` → topics, homepage, Pages. Never create releases, tags or asset names by hand.
+  `current.apk` → topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync`
   at the workspace root.

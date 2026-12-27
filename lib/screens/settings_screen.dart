@@ -142,8 +142,7 @@ class SettingsScreen extends StatelessWidget {
                 ),
               ),
               const UiAppearanceSection(),
-              const UiUpdateSection(storeId: 'batterly'),
-              const UiDeveloperSection(),
+              const UiUpdateSection(storeId: 'current'),
             ],
           );
         },
