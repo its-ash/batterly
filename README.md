@@ -1,8 +1,8 @@
-# Current
+# Batterly
 
 Live charging watts and amps, battery drain history and a charge alarm.
 
-**[Website](https://current.itsash.in)** · **[Download APK](https://github.com/its-ash/current/releases/latest/download/current.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://batterly.itsash.in)** · **[Download APK](https://github.com/its-ash/batterly/releases/latest/download/batterly.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -17,7 +17,7 @@ Live charging watts and amps, battery drain history and a charge alarm.
   sample logged every minute for 7 days. Starts again after a reboot. The status-bar icon can show the
   battery percent or the live charging watts.
 - **Battery health**: the real capacity in mAh, measured from your charges, compared with the design
-  capacity as a health %, with a trend over time. Charge cycles reported by Android 14+, plus Current's
+  capacity as a health %, with a trend over time. Charge cycles reported by Android 14+, plus Batterly's
   own count on any Android version.
 - **Official battery data** (Android 14+, optional): state of health, manufacturing date and first-use
   date, after a one-time `adb shell pm grant com.itsash.batterly android.permission.BATTERY_STATS`.
@@ -31,14 +31,14 @@ Live charging watts and amps, battery drain history and a charge alarm.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Current from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/current/releases/latest/download/current.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Batterly from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/batterly/releases/latest/download/batterly.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later. Allow notifications (Android 13+) and, for the background
-monitor, set Current to "Unrestricted" or "Don't optimize" in battery settings so Android keeps it running.
+monitor, set Batterly to "Unrestricted" or "Don't optimize" in battery settings so Android keeps it running.
 
 Some phones do not report the charging current, or report it in different units or with the opposite
-sign. Current corrects the unit and sign (see `CLAUDE.md`); without a current sensor it shows level,
+sign. Batterly corrects the unit and sign (see `CLAUDE.md`); without a current sensor it shows level,
 voltage and temperature only.
 
 ## Develop
@@ -57,7 +57,7 @@ make deploy        # bump version, build, tag, push, GitHub release (see store.m
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `current.apk`. Ash Store and the website pick up the new
+a GitHub release with `batterly.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

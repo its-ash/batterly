@@ -17,7 +17,7 @@ class BatterlyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Current',
+      title: 'Batterly',
       home: HomeScreen(platform: platform),
     );
   }
